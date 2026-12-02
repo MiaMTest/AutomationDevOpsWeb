@@ -17,7 +17,7 @@ public class BrowserTest {
 	public void getData()
 	{
 		System.out.println("Hello, test for DevOps simple web");
-		System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
+		//System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
 		WebDriver driver =new ChromeDriver();
 		driver.get("https://miam-c0fmaee0g0axbagu.norwayeast-01.azurewebsites.net/");
 		String text =driver.findElement(By.cssSelector("h1")).getText();
